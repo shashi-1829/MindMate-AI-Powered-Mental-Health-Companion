@@ -1,0 +1,21 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+
+# Build files
+dist/
+build/
+
+# Python files
+__pycache__/
+venv/
+
+# Editor files
+.vscode/
